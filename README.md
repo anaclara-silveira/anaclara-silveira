@@ -1,17 +1,11 @@
 # 👋 Olá, eu sou a Ana!
 
 🎓 Sou estudante de **Ciência da Computação** e estou começando minha jornada no mundo da programação.  
-💡 Curioso por natureza, adoro aprender coisas novas, resolver problemas e entender como a tecnologia funciona por trás das telas.
+💡 Curiosa por natureza, adoro aprender coisas novas, resolver problemas e entender como a tecnologia funciona por trás das telas.
 
 ## 🚀 Um pouco sobre mim
 - 🧠 Atualmente estudando: lógica de programação, algoritmos e estruturas de dados
 - 🎯 Objetivo: Me tornar uma desenvolvedora competente e construir projetos que impactem positivamente a vida das pessoas
-
-## 🛠️ Habilidades (em desenvolvimento)
-
-- Lógica de programação
-- Git e GitHub
-- Algoritmos básicos
 
 ## 📚 O que você vai encontrar por aqui
 
