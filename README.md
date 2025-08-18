@@ -11,7 +11,7 @@
 
 Aqui no meu GitHub, vou postar meus projetos de estudo, exercícios, desafios de programação e experiências com novas tecnologias conforme eu for aprendendo. Mesmo que simples, cada projeto representa um passo no meu aprendizado.
 
-## 🌱 Estou aberto(a) a:
+## 🌱 Estou aberta a:
 
 - Trocar ideias com outras pessoas que também estão começando
 - Participar de projetos simples em grupo
